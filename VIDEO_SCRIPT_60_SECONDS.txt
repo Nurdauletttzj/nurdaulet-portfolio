@@ -1,0 +1,5 @@
+Hello, my name is Nurdaulet Pernebek. I am a fourth-year Statistics and Data Science student at Suleyman Demirel University. Welcome to my data science portfolio.
+
+Here, I present three analysis projects. First, I built a logistic regression model with historical Gapminder data. It achieved 94.73 percent test accuracy. Second, I compared speech emotion recognition models using recorded results from the RAVDESS dataset. Third, I analyzed and validated football player data to prepare it for future recommendations.
+
+You can also explore NurBILIM, my mathematics learning platform prototype, and Animal Shelter Management System, a team database project. Each data analysis page includes methods, visualizations, data sources and code. Thank you!
